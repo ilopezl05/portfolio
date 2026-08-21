@@ -15,6 +15,7 @@ function App() {
   return (
     <BrowserRouter>
       <div className="min-h-screen flex flex-col">
+        <Analytics />
         <div className="bg-purple-600 text-sm md:text-lg mb-4 p-3 rounded-2xl">
           <p className="animate-pulse">
             IshyCodes is currently undergoing a transformation. Watch us build!
