@@ -1,5 +1,6 @@
 import "./App.css";
 import "devicon/devicon.min.css";
+import { Analytics } from "@vercel/analytics/next";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import About from "./pages/About";
