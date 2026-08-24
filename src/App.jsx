@@ -1,6 +1,7 @@
 import "./App.css";
 import "devicon/devicon.min.css";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -16,6 +17,7 @@ function App() {
     <BrowserRouter>
       <div className="min-h-screen flex flex-col">
         <Analytics />
+        <SpeedInsights />
         <div className="bg-purple-600 text-sm md:text-lg mb-4 p-3 rounded-2xl">
           <p className="animate-pulse">
             IshyCodes is currently undergoing a transformation. Watch us build!
